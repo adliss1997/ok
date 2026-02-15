@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZenFocus | Приложение для медитации</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.0/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        /* Небольшие кастомные стили для минимализма */
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif; }
+        .hero { background-color: #f5fcfc; } /* Легкий мятный оттенок */
+        .feature-icon { font-size: 3rem; color: #00d1b2; margin-bottom: 1rem; }
+        .footer { background-color: #fafafa; padding: 3rem 1.5rem; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar is-fixed-top has-shadow" role="navigation" aria-label="main navigation">
+        <div class="container">
+            <div class="navbar-brand">
+                <a class="navbar-item has-text-weight-bold is-size-4" href="#">
+                    <span class="icon has-text-primary mr-2"><i class="fas fa-spa"></i></span>
+                    ZenFocus
+                </a>
+                <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarBasic">
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                </a>
+            </div>
+
+            <div id="navbarBasic" class="navbar-menu">
+                <div class="navbar-end">
+                    <a href="index.html" class="navbar-item is-active">Главная</a>
+                    <a href="#about" class="navbar-item">О приложении</a>
+                    <a href="#features" class="navbar-item">Возможности</a>
+                    <a href="faq.html" class="navbar-item">FAQ</a>
+                    <a href="contacts.html" class="navbar-item">Контакты</a>
+                    <div class="navbar-item">
+                        <a href="#download" class="button is-primary is-outlined">
+                            <strong>Скачать</strong>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero is-medium is-fullheight-with-navbar">
+        <div class="hero-body">
+            <div class="container has-text-centered">
+                <p class="title is-1 is-spaced has-text-black">
+                    Осознанность <br> в каждом вдохе
+                </p>
+                <p class="subtitle is-4 has-text-grey">
+                    Ваш персональный гид по медитации и здоровому сну. <br>
+                    Простые практики по 10 минут в день.
+                </p>
+                <div class="buttons is-centered mt-6">
+                    <a href="#download" class="button is-primary is-large is-rounded">
+                        Начать бесплатно
+                    </a>
+                    <a href="#demo" class="button is-light is-large is-rounded">
+                        <span class="icon"><i class="fas fa-play"></i></span>
+                        <span>Как это работает</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section is-medium has-background-white">
+        <div class="container">
+            <div class="columns is-vcentered">
+                <div class="column is-6">
+                    <h2 class="title is-2 has-text-black">Почему ZenFocus?</h2>
+                    <p class="content is-size-5 has-text-grey-dark">
+                        Мы создали приложение, которое убирает визуальный шум и помогает сосредоточиться на главном — вашем ментальном здоровье.
+                    </p>
+                    <p class="content">
+                        В отличие от перегруженных сервисов, ZenFocus предлагает чистый интерфейс и только научно доказанные методики релаксации. Настройте таймер, выберите фон и просто дышите.
+                    </p>
+                </div>
+                <div class="column is-6 has-text-centered">
+                    <figure class="image is-4by3">
+                        <img src="https://avatars.mds.yandex.net/i?id=23103379c05062eaa6f705e38ff49cbe5ac199bf-12421685-images-thumbs&n=13" alt="Медитация на природе" style="object-fit: cover; border-radius: 8px;">
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="section has-background-light">
+        <div class="container">
+            <div class="has-text-centered mb-6">
+                <h2 class="title is-2 has-text-black">Что внутри?</h2>
+            </div>
+            <div class="columns">
+                <div class="column is-4">
+                    <div class="card p-5 has-text-centered h-100" style="height: 100%;">
+                        <div class="card-content">
+                            <i class="fas fa-moon feature-icon"></i>
+                            <p class="title is-4">Здоровый сон</p>
+                            <p class="subtitle is-6">Аудио-истории и звуки природы, помогающие уснуть за 15 минут.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="column is-4">
+                    <div class="card p-5 has-text-centered" style="height: 100%;">
+                        <div class="card-content">
+                            <i class="fas fa-brain feature-icon"></i>
+                            <p class="title is-4">Фокус и работа</p>
+                            <p class="subtitle is-6">Специальные плейлисты для повышения концентрации внимания.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="column is-4">
+                    <div class="card p-5 has-text-centered" style="height: 100%;">
+                        <div class="card-content">
+                            <i class="fas fa-wind feature-icon"></i>
+                            <p class="title is-4">Дыхание</p>
+                            <p class="subtitle is-6">Визуальные гиды по дыхательным практикам (квадратное дыхание, 4-7-8).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="content has-text-centered">
+            <p>
+                <strong class="has-text-black">ZenFocus</strong>  <br>
+                Проект создан в учебных целях.
+            </p>
+            <div class="buttons is-centered">
+                <a href="https://github.com/krantro2938/prak-7" class="button is-small is-ghost"><i class="fab fa-github"></i>&nbsp;GitHub</a>
+                <a href="#" class="button is-small is-ghost"><i class="fab fa-telegram"></i>&nbsp;Telegram</a>
+                <a href="mailto:email@example.com" class="button is-small is-ghost"><i class="fas fa-envelope"></i>&nbsp;Email</a>
+            </div>
+            <nav class="mb-4">
+                <a href="index.html" class="has-text-primary mx-2">Главная</a>
+                <a href="faq.html" class="has-text-primary mx-2">FAQ</a>
+                <a href="contacts.html" class="has-text-primary mx-2">Контакты</a>
+            </nav>
+            <p class="is-size-7 has-text-grey-light">
+                © 2025 ZenFocus App.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+            if ($navbarBurgers.length > 0) {
+                $navbarBurgers.forEach( el => {
+                    el.addEventListener('click', () => {
+                        const target = el.dataset.target;
+                        const $target = document.getElementById(target);
+                        el.classList.toggle('is-active');
+                        $target.classList.toggle('is-active');
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
